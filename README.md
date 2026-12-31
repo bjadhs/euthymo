@@ -135,3 +135,7 @@ References: [Apple App Review privacy requirements](https://developer.apple.com/
 ## KidsCare pages
 
 KidsCare’s separate family-care beta is hosted alongside Euthymo at `/kidscare/`, with its own `/kidscare/privacy/` policy and `/kidscare/support/` help page. These describe KidsCare 1.0 TestFlight behavior, including local care data and optional OpenRouter AI. They do not replace Euthymo’s policy. Use the verified public HTTPS URLs in KidsCare’s Apple metadata. `release:check` requires all three exports.
+
+## Verbatimly pages
+
+Verbatimly, a separate speech app, has `/verbatimly/`, its own `/verbatimly/privacy/` policy and `/verbatimly/support/`. The policy describes the app as it works in private testing on 31 December 2026. Compare it with the app again before outside testers join, because hosting, sign-in and consent will change it. `release:check` requires all three exports.

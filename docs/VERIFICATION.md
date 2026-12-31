@@ -1,5 +1,11 @@
 # Website verification — 4–5 October 2026
 
+## Verbatimly pages — 31 December 2026
+
+Added `/verbatimly/`, `/verbatimly/privacy/` and `/verbatimly/support/` with the existing document layout and published contact, in a separate worktree from origin/main. The policy was written from the app and server source: what is uploaded, OpenRouter and the model makers, the 30-day limit on text and reports, operator review of stored text, iCloud sync being on from the start, on-device practice, permissions, deletion and export. Euthymo and KidsCare pages are unchanged.
+
+ESLint, the production export, TypeScript and `release:check` passed. In Chrome at 1280 and 390 px the three pages had no sideways scrolling, no browser errors, correct titles and canonical URLs, and no broken internal, fragment or external links. No accessibility audit was done.
+
 ## KidsCare pages — 30 October 2026
 
 Added `/kidscare/`, `/kidscare/privacy/` and `/kidscare/support/` using the existing document layout and published developer contact. The policy describes the current KidsCare 1.0 beta: local records, optional consented OpenRouter requests, selected-thread history, optional names/derived age, 30-day readable-chat retention, exports, recovery copies, deletion and demonstration services. Existing Euthymo policy content is unchanged.
